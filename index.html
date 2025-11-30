@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мандрівка мрії: Японія</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌸 Подорож до Японії</h1>
+        <p>Країна вранішнього сонця чекає на тебе</p>
+    </header>
+
+    <nav>
+        <a href="#about">Про країну</a>
+        <a href="#places">Що відвідати</a>
+        <a href="#calculator">Бюджет</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>Чому саме Японія?</h2>
+            <p>Японія — це дивовижне поєднання стародавніх традицій та передових технологій. Тут ви побачите хмарочоси поруч із храмами.</p>
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Гора Фудзі">
+        </section>
+
+        <section id="places">
+            <h2>Топ місць для відвідування</h2>
+            <ul>
+                <li>Токіо — неонові вогні та район Шібуя.</li>
+                <li>Кіото — стародавні храми та гейші.</li>
+                <li>Осака — гастрономічна столиця.</li>
+            </ul>
+        </section>
+
+        <section id="calculator">
+            <h2>Планування бюджету</h2>
+            <p>Введіть кількість днів, щоб дізнатися орієнтовну вартість подорожі (без перельоту).</p>
+            
+            <input type="number" id="daysInput" placeholder="Кількість днів">
+            <button onclick="calculateBudget()">Розрахувати</button>
+            <button onclick="sayHello()">Привітатися</button>
+            
+            <p id="outputResult" class="result-text"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Моя мандрівка мрії. Студент: [Твоє Ім'я]</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
